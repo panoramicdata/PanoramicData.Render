@@ -7,7 +7,6 @@ internal sealed partial class FountainPageBuilder(
 {
 	private const float _lineHeight = FountainPdfLayout.LineHeight;
 	private readonly List<FountainPdfPage> _pages = [];
-	private float _baseline = FountainPdfLayout.FirstBaseline;
 	private int _pageNumber;
 	private string? _act;
 	private string? _previousSpeaker;

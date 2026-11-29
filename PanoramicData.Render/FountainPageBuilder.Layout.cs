@@ -4,6 +4,8 @@ namespace PanoramicData.Render;
 
 internal sealed partial class FountainPageBuilder
 {
+	private float _baseline = FountainPdfLayout.FirstBaseline;
+
 	private void AddCentered(string text, bool underline = false, int after = 1)
 	{
 		foreach (var line in formatter.Wrap(text, layout.PageWidth - 144))

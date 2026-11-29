@@ -152,7 +152,7 @@ When investigating a visual rendering issue (wrong position, wrong color, wrong 
 
 This project uses **Spec-Driven Development** combined with **Test-Driven Development (TDD)**:
 
-1. **Spec first:** Every feature is defined in `DESIGN.md` and the phase plan docs before implementation begins
+1. **Spec first:** Every feature is defined in DESIGN.md and the phase plan docs before implementation begins
 2. **Tests first:** Write failing tests that verify the spec, then implement to make them pass
 3. **Full coverage:** 100% code coverage is required at every commit, enforced in CI
 4. **All tests pass:** No commit may break existing tests
@@ -184,7 +184,7 @@ This applies to all test categories: unit tests, integration tests, visual regre
 
 #### Spec Changes
 
-The spec (`DESIGN.md`, phase docs) can change over time, but only deliberately:
+The spec (DESIGN.md, phase docs) can change over time, but only deliberately:
 - Propose the change with rationale
 - Get agreement before implementing
 - Update the spec docs first, then update implementation and tests
@@ -256,7 +256,7 @@ The GUID format is `p2-user-<hex>` as assigned by the demo issues panel.
 
 ### Key Documents
 
-- `DESIGN.md`, Full architecture and technical design
+- DESIGN.md, Full architecture and technical design
 - The PLAN document at the repository root, Phased implementation roadmap
 - `docs/plans/phase-*.md`, Detailed per-phase deliverables with hierarchical step numbering
 - `docs/plans/current-status.md`, Current working state for session continuity
