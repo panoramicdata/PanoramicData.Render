@@ -1,0 +1,25 @@
+{
+	"titlePage": {
+		"HAMLET": "To be."
+	},
+	"blocks": [
+		{
+			"kind": "Dialogue",
+			"text": "OPHELIA",
+			"speech": [
+				{
+					"text": "My lord.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Action",
+			"text": "Now a lone CR line."
+		},
+		{
+			"kind": "Transition",
+			"text": "FADE IN:"
+		}
+	]
+}

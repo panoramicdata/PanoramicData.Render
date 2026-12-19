@@ -1,0 +1,73 @@
+{
+	"titlePage": {
+		"Author": "Jules Poster",
+		"Credit": "Written by",
+		"Title": "The Station"
+	},
+	"blocks": [
+		{
+			"kind": "Centered",
+			"text": "ACT ONE"
+		},
+		{
+			"kind": "Transition",
+			"text": "FADE IN:"
+		},
+		{
+			"kind": "Scene",
+			"text": "INT. STATION - NIGHT"
+		},
+		{
+			"kind": "Action",
+			"text": "The clock stops."
+		},
+		{
+			"kind": "Dialogue",
+			"text": "ANA (V.O.)",
+			"speech": [
+				{
+					"text": "(quietly)",
+					"parenthetical": true
+				},
+				{
+					"text": "I missed the last train.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Transition",
+			"text": "FADE OUT."
+		},
+		{
+			"kind": "Centered",
+			"text": "END OF ACT ONE"
+		},
+		{
+			"kind": "Centered",
+			"text": "ACT TWO"
+		},
+		{
+			"kind": "Scene",
+			"text": "EXT. PLATFORM - NIGHT"
+		},
+		{
+			"kind": "Action",
+			"text": "A light flickers."
+		},
+		{
+			"kind": "Dialogue",
+			"text": "SAM",
+			"speech": [
+				{
+					"text": "I can wait with you.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Centered",
+			"text": "END OF ACT TWO"
+		}
+	]
+}

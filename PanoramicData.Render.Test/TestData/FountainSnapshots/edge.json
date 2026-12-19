@@ -1,0 +1,136 @@
+{
+	"titlePage": {
+		"Author": "Jules Poster",
+		"Contact": "hello@example.com\nsecond line",
+		"Title": "Edge Cases"
+	},
+	"blocks": [
+		{
+			"kind": "Centered",
+			"text": "CHARACTERS"
+		},
+		{
+			"kind": "Action",
+			"text": "ANA - The caretaker."
+		},
+		{
+			"kind": "Centered",
+			"text": "ACT ONE"
+		},
+		{
+			"kind": "Scene",
+			"text": "SCENE 1"
+		},
+		{
+			"kind": "Action",
+			"text": "   Indented action keeps its indent.\nSecond line of action.\n!FORCED ACTION"
+		},
+		{
+			"kind": "Scene",
+			"text": "INT. KITCHEN - NIGHT"
+		},
+		{
+			"kind": "Action",
+			"text": "A small kitchen.  MOTHER stirs a pot."
+		},
+		{
+			"kind": "Dialogue",
+			"text": "MOTHER (V.O.)",
+			"speech": [
+				{
+					"text": "(quietly)",
+					"parenthetical": true
+				},
+				{
+					"text": "Is that you?",
+					"parenthetical": false
+				},
+				{
+					"text": "",
+					"parenthetical": false
+				},
+				{
+					"text": "Still me.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Dialogue",
+			"text": "JACK",
+			"speech": [
+				{
+					"text": "It is.",
+					"parenthetical": false
+				}
+			],
+			"dual": true
+		},
+		{
+			"kind": "Transition",
+			"text": "CUT TO:"
+		},
+		{
+			"kind": "Transition",
+			"text": "FADE TO BLACK"
+		},
+		{
+			"kind": "Lyric",
+			"text": "First lyric"
+		},
+		{
+			"kind": "Lyric",
+			"text": "Second lyric"
+		},
+		{
+			"kind": "Action",
+			"text": "Not a lyric."
+		},
+		{
+			"kind": "PageBreak",
+			"text": ""
+		},
+		{
+			"kind": "Dialogue",
+			"text": "McCLANE",
+			"speech": [
+				{
+					"text": "Yippee.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Action",
+			"text": "Enter CINDERELLA and BUTTONS."
+		},
+		{
+			"kind": "Action",
+			"text": "CINDERELLA exits."
+		},
+		{
+			"kind": "Centered",
+			"text": "INTERVAL"
+		},
+		{
+			"kind": "Action",
+			"text": "lower case cue\nnot dialogue"
+		},
+		{
+			"kind": "Action",
+			"text": "..not a heading"
+		},
+		{
+			"kind": "Transition",
+			"text": "FADE OUT."
+		},
+		{
+			"kind": "Centered",
+			"text": "END OF ACT ONE"
+		},
+		{
+			"kind": "Centered",
+			"text": "THE END"
+		}
+	]
+}

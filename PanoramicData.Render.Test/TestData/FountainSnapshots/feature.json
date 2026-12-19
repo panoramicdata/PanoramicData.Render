@@ -1,0 +1,49 @@
+{
+	"titlePage": {
+		"Author": "Jules Poster",
+		"Credit": "Written by",
+		"Title": "The Long Way"
+	},
+	"blocks": [
+		{
+			"kind": "Transition",
+			"text": "FADE IN:"
+		},
+		{
+			"kind": "Scene",
+			"text": "EXT. HILL ROAD - DAWN"
+		},
+		{
+			"kind": "Action",
+			"text": "A silver car rests beside a bend in the road."
+		},
+		{
+			"kind": "Dialogue",
+			"text": "LEA",
+			"speech": [
+				{
+					"text": "(checking the map)",
+					"parenthetical": true
+				},
+				{
+					"text": "We missed the turn.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Dialogue",
+			"text": "DOM",
+			"speech": [
+				{
+					"text": "The road must go somewhere.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Action",
+			"text": "The car rolls towards the valley."
+		}
+	]
+}

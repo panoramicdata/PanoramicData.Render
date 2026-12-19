@@ -1,0 +1,82 @@
+{
+	"titlePage": [],
+	"blocks": [
+		{
+			"kind": "Direction",
+			"form": "Transition",
+			"start": 0,
+			"length": 8,
+			"text": "FADE IN:"
+		},
+		{
+			"kind": "Scene",
+			"form": "Heading",
+			"start": 10,
+			"length": 20,
+			"text": "INT. STATION - NIGHT"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 32,
+			"length": 16,
+			"text": "The clock stops."
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 50,
+			"length": 46,
+			"text": "Ana (V.O.)",
+			"character": "Ana",
+			"characterKey": "ANA",
+			"extension": "(V.O.)",
+			"dual": false,
+			"lines": [
+				{
+					"text": "I missed the last train.",
+					"parenthetical": false
+				},
+				{
+					"text": "",
+					"parenthetical": false
+				},
+				{
+					"text": "Again.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 98,
+			"length": 16,
+			"text": "SAM",
+			"character": "SAM",
+			"characterKey": "SAM",
+			"extension": null,
+			"dual": true,
+			"lines": [
+				{
+					"text": "Not again.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Direction",
+			"form": "Transition",
+			"start": 116,
+			"length": 11,
+			"text": "SMASH TO:"
+		},
+		{
+			"kind": "EndOf",
+			"form": "Centered",
+			"start": 129,
+			"length": 9,
+			"text": "THE END"
+		}
+	]
+}

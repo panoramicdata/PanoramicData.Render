@@ -29,5 +29,8 @@
   <ItemGroup>
     <!-- The font the text-measurement tests use on every machine; see TestData/Fonts/README.md. -->
     <None Include="TestData\Fonts\**" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The Fountain examples, and the parsed form pinned for each source in FountainCorpus. -->
+    <None Include="..\docs\examples\*.fountain" Link="TestData\Examples\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="TestData\FountainSnapshots\**" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>
