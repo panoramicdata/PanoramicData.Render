@@ -13,7 +13,7 @@ internal sealed class SourceText
 	private const byte _boneyard = 1;
 	private const byte _note = 2;
 
-	private SourceText(string source, IReadOnlyList<SourceLine> lines, IReadOnlyList<TextRange> notes)
+	internal SourceText(string source, IReadOnlyList<SourceLine> lines, IReadOnlyList<TextRange> notes)
 	{
 		Source = source;
 		Lines = lines;

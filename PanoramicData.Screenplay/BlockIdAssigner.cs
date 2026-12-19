@@ -23,18 +23,8 @@ internal sealed class BlockIdAssigner(string oldSource, string newSource, int ne
 		(_old, _new) = (oldBlocks, newBlocks);
 		_ids = new BlockId?[newBlocks.Count];
 		_used = new bool[oldBlocks.Count];
-		var prefix = 0;
-		while (prefix < _old.Count && prefix < _new.Count && Same(prefix, prefix))
-		{
-			Match(prefix, prefix++);
-		}
-
-		var suffix = 0;
-		while (suffix < _old.Count - prefix && suffix < _new.Count - prefix && Same(_old.Count - suffix - 1, _new.Count - suffix - 1))
-		{
-			suffix++;
-			Match(_old.Count - suffix, _new.Count - suffix);
-		}
+		var prefix = MatchPrefix();
+		var suffix = MatchSuffix(prefix);
 
 		var anchors = Anchors(prefix, _old.Count - suffix, prefix, _new.Count - suffix);
 		anchors.ForEach(anchor => Match(anchor.Old, anchor.New));
@@ -42,6 +32,31 @@ internal sealed class BlockIdAssigner(string oldSource, string newSource, int ne
 		anchors.Add((_old.Count - suffix, _new.Count - suffix));
 		PairBetween(prefix, anchors);
 		return [.. _new.Select((block, index) => block with { Id = _ids[index] ?? new BlockId(NextId++) })];
+	}
+
+	// Matches the unchanged blocks at the start; returns how many.
+	private int MatchPrefix()
+	{
+		var prefix = 0;
+		while (prefix < _old.Count && prefix < _new.Count && Same(prefix, prefix))
+		{
+			Match(prefix, prefix++);
+		}
+
+		return prefix;
+	}
+
+	// Matches the unchanged blocks at the end, short of the prefix; returns how many.
+	private int MatchSuffix(int prefix)
+	{
+		var suffix = 0;
+		while (suffix < _old.Count - prefix && suffix < _new.Count - prefix && Same(_old.Count - suffix - 1, _new.Count - suffix - 1))
+		{
+			suffix++;
+			Match(_old.Count - suffix, _new.Count - suffix);
+		}
+
+		return suffix;
 	}
 
 	private void Match(int oldIndex, int newIndex)

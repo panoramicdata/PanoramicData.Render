@@ -76,7 +76,7 @@ internal static partial class BlockClassifier
 
 	private static string Words(string text) => FountainSyntax.PlainText(text).Trim().ToUpperInvariant();
 
-	[GeneratedRegex(@"^(?:ACT\s+(?:\d+|[IVXLCDM]+|[A-Z]+(?:[ -][A-Z]+)?)|TEASER|COLD OPEN|TAG)$", RegexOptions.CultureInvariant)]
+	[GeneratedRegex(@"^(?:ACT\s+(?:\d+|[IVXLCDM]+|[A-Z]+(?:[ -][A-Z]+)?)|TEASER|COLD OPEN|TAG)$", RegexOptions.CultureInvariant, 1000)]
 	private static partial Regex ActStart();
 
 	[GeneratedRegex(@"^(?:(?<enter>Enter)|Exit|Exeunt)(?:\s+(?<names>[^.]+?))?\.?$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant, 1000)]

@@ -44,7 +44,7 @@ public sealed class TextChangeTests
 	[Fact]
 	public void Changes_ApplyThenInvertGivesTheOriginal_ForRandomChanges()
 	{
-		var random = new Random(421);
+		var random = new TestRandom(421);
 		foreach (var source in Scripts.FixtureSources())
 		{
 			for (var trial = 0; trial < 50; trial++)

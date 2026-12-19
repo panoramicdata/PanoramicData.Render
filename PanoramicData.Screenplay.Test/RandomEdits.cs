@@ -9,7 +9,7 @@ internal static class RandomEdits
 		">INTERVAL<", ">", "<", "!", "@", "^", "===", "[[", "]]", "/*", "*/", "INT. ", "CUT TO:", "Enter ANA.", "ANA exits.", "Title: X\n", "  \n"
 	];
 
-	public static TextChange Change(Random random, string source)
+	public static TextChange Change(TestRandom random, string source)
 	{
 		var start = random.Next(source.Length + 1);
 		var length = random.Next(3) == 0 ? 0 : random.Next(Math.Min(source.Length - start, 30) + 1);
@@ -17,7 +17,7 @@ internal static class RandomEdits
 		return new TextChange(start, length, text);
 	}
 
-	public static List<TextChange> Changes(Random random, string source, int count)
+	public static List<TextChange> Changes(TestRandom random, string source, int count)
 	{
 		var changes = new List<TextChange>();
 		var text = source;

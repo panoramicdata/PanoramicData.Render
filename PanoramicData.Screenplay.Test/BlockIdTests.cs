@@ -10,7 +10,7 @@ public sealed class BlockIdTests
 	[Fact]
 	public void Apply_ReadsTheSameBlocksAsAFullParse_ForRandomChanges()
 	{
-		var random = new Random(405);
+		var random = new TestRandom(405);
 		foreach (var source in Scripts.FixtureSources())
 		{
 			var document = Scripts.Parse(source);
@@ -30,7 +30,7 @@ public sealed class BlockIdTests
 	[Fact]
 	public void Apply_KeepsIdsUniqueAndNeverReusesThem_ForRandomChanges()
 	{
-		var random = new Random(410);
+		var random = new TestRandom(410);
 		var document = Scripts.Parse(Scripts.Stage);
 		var seen = document.Blocks.Select(static block => block.Id).ToHashSet();
 		for (var trial = 0; trial < 500; trial++)
@@ -49,7 +49,7 @@ public sealed class BlockIdTests
 	[Fact]
 	public void Apply_ThenTheInverseGivesBackTheSourceAndBlocks_ForRandomChanges()
 	{
-		var random = new Random(413);
+		var random = new TestRandom(413);
 		foreach (var source in Scripts.FixtureSources())
 		{
 			var document = Scripts.Parse(source);
@@ -129,7 +129,7 @@ public sealed class BlockIdTests
 	[Fact]
 	public void Apply_IsDeterministic()
 	{
-		var random = new Random(7);
+		var random = new TestRandom(7);
 		var changes = RandomEdits.Changes(random, Scripts.Outline, 40);
 
 		var first = Scripts.Parse(Scripts.Outline).Apply(changes);

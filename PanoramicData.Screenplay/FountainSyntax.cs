@@ -44,18 +44,18 @@ internal static partial class FountainSyntax
 	/// <summary>The text without Fountain emphasis marks, for recognising words such as <c>ACT ONE</c>.</summary>
 	public static string PlainText(string value) => Emphasis().Replace(value, string.Empty);
 
-	[GeneratedRegex(@"^(?:INT[./]|EXT[./]|EST\.|I/E\.)(?:\s|/|[A-Z])", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+	[GeneratedRegex(@"^(?:INT[./]|EXT[./]|EST\.|I/E\.)(?:\s|/|[A-Z])", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant, 1000)]
 	private static partial Regex SceneHeading();
 
-	[GeneratedRegex(@"^(?:INT|EXT|EST|INT\.?/EXT|I/E)[.\s]", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+	[GeneratedRegex(@"^(?:INT|EXT|EST|INT\.?/EXT|I/E)[.\s]", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant, 1000)]
 	private static partial Regex StageHeading();
 
-	[GeneratedRegex(@"\s+#[^#]+#\s*$", RegexOptions.CultureInvariant)]
+	[GeneratedRegex(@"\s+#[^#]+#\s*$", RegexOptions.CultureInvariant, 1000)]
 	private static partial Regex SceneNumber();
 
-	[GeneratedRegex(@"^([A-Za-z][\w /'-]*):\s*(.*)$", RegexOptions.CultureInvariant)]
+	[GeneratedRegex(@"^([A-Za-z][\w /'-]*):\s*(.*)$", RegexOptions.CultureInvariant, 1000)]
 	private static partial Regex TitleFieldPattern();
 
-	[GeneratedRegex(@"[*_\\]", RegexOptions.CultureInvariant)]
+	[GeneratedRegex(@"[*_\\]", RegexOptions.CultureInvariant, 1000)]
 	private static partial Regex Emphasis();
 }

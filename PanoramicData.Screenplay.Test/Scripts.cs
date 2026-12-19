@@ -83,8 +83,14 @@ internal static class Scripts
 	/// <summary>Reads a script, through the overload without a cancellation token.</summary>
 	public static ScreenplayDocument Parse(string source) => ScreenplayDocument.Parse(source);
 
-	public static string Fixture(string name) =>
-		File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "Fixtures", name)).ReplaceLineEndings("\n");
+	/// <summary>A fixture's source, found by its path relative to the fixtures folder among the fixtures there.</summary>
+	public static string Fixture(string relativePath)
+	{
+		var root = Path.Combine(AppContext.BaseDirectory, "Fixtures");
+		var path = Directory.GetFiles(root, "*.fountain", SearchOption.AllDirectories)
+			.Single(file => string.Equals(Path.GetRelativePath(root, file), relativePath, StringComparison.Ordinal));
+		return File.ReadAllText(path).ReplaceLineEndings("\n");
+	}
 
 	public static IEnumerable<string> FixtureSources()
 	{

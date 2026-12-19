@@ -6,7 +6,7 @@ namespace PanoramicData.Screenplay;
 /// </summary>
 public sealed partial class ScreenplayDocument
 {
-	private ScreenplayDocument(SourceText text, ParsedTitle title, IReadOnlyList<ScreenplayBlock> blocks, int nextBlockId)
+	internal ScreenplayDocument(SourceText text, ParsedTitle title, IReadOnlyList<ScreenplayBlock> blocks, int nextBlockId)
 	{
 		Text = text;
 		Title = title;

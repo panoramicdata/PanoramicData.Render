@@ -14,6 +14,6 @@ public static partial class CharacterKeys
 		return Spaces().Replace(name.Trim(), " ").ToUpperInvariant();
 	}
 
-	[GeneratedRegex(@"\s+", RegexOptions.CultureInvariant)]
+	[GeneratedRegex(@"\s+", RegexOptions.CultureInvariant, 1000)]
 	private static partial Regex Spaces();
 }
