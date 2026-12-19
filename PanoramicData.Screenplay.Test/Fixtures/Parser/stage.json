@@ -1,0 +1,164 @@
+{
+	"titlePage": [
+		{
+			"key": "Title",
+			"value": "A Small Light"
+		},
+		{
+			"key": "Credit",
+			"value": "A play by"
+		},
+		{
+			"key": "Author",
+			"value": "Jules Poster"
+		}
+	],
+	"blocks": [
+		{
+			"kind": "Direction",
+			"form": "Centered",
+			"start": 61,
+			"length": 12,
+			"text": "CHARACTERS"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 75,
+			"length": 28,
+			"text": "ANA - The library caretaker."
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 105,
+			"length": 35,
+			"text": "SAM - A neighbour with a spare key."
+		},
+		{
+			"kind": "Direction",
+			"form": "Centered",
+			"start": 142,
+			"length": 9,
+			"text": "SETTING"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 153,
+			"length": 17,
+			"text": "A closed library."
+		},
+		{
+			"kind": "Direction",
+			"form": "Centered",
+			"start": 172,
+			"length": 6,
+			"text": "TIME"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 180,
+			"length": 13,
+			"text": "After sunset."
+		},
+		{
+			"kind": "Act",
+			"form": "Centered",
+			"start": 195,
+			"length": 7,
+			"text": "ACT I"
+		},
+		{
+			"kind": "Scene",
+			"form": "Heading",
+			"start": 204,
+			"length": 8,
+			"text": "SCENE 1"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 214,
+			"length": 28,
+			"text": "A light glows in the window."
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 244,
+			"length": 31,
+			"text": "ANA",
+			"character": "ANA",
+			"characterKey": "ANA",
+			"extension": null,
+			"dual": false,
+			"lines": [
+				{
+					"text": "(quietly)",
+					"parenthetical": true
+				},
+				{
+					"text": "I found the key.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 277,
+			"length": 30,
+			"text": "SAM",
+			"character": "SAM",
+			"characterKey": "SAM",
+			"extension": null,
+			"dual": false,
+			"lines": [
+				{
+					"text": "Then who locked the door?",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Scene",
+			"form": "Heading",
+			"start": 309,
+			"length": 8,
+			"text": "SCENE 2"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 319,
+			"length": 14,
+			"text": "A door closes."
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 335,
+			"length": 22,
+			"text": "ANA",
+			"character": "ANA",
+			"characterKey": "ANA",
+			"extension": null,
+			"dual": false,
+			"lines": [
+				{
+					"text": "We can leave now.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "EndOf",
+			"form": "Centered",
+			"start": 359,
+			"length": 14,
+			"text": "END OF ACT I"
+		}
+	]
+}

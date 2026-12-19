@@ -27,6 +27,11 @@ Render Fountain stage plays, teleplays and feature screenplays with a layout
 selected at render time. See the [Fountain rendering guide](docs/fountain-rendering.md)
 for the BBC profiles, source conventions and example scripts.
 
+The scripts are read by [PanoramicData.Screenplay](PanoramicData.Screenplay/README.md),
+a second package from this repository with no UI and no storage: an element
+model with stable block ids, a Fountain parser and writer, text changes that
+apply and invert, and version comparison.
+
 ## Quick Start
 
 ```csharp

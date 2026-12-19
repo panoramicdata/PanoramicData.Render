@@ -1,0 +1,84 @@
+{
+	"titlePage": [
+		{
+			"key": "Title",
+			"value": "The Long Way"
+		},
+		{
+			"key": "Credit",
+			"value": "Written by"
+		},
+		{
+			"key": "Author",
+			"value": "Jules Poster"
+		}
+	],
+	"blocks": [
+		{
+			"kind": "Direction",
+			"form": "Transition",
+			"start": 61,
+			"length": 8,
+			"text": "FADE IN:"
+		},
+		{
+			"kind": "Scene",
+			"form": "Heading",
+			"start": 71,
+			"length": 21,
+			"text": "EXT. HILL ROAD - DAWN"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 94,
+			"length": 45,
+			"text": "A silver car rests beside a bend in the road."
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 141,
+			"length": 42,
+			"text": "LEA",
+			"character": "LEA",
+			"characterKey": "LEA",
+			"extension": null,
+			"dual": false,
+			"lines": [
+				{
+					"text": "(checking the map)",
+					"parenthetical": true
+				},
+				{
+					"text": "We missed the turn.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 185,
+			"length": 31,
+			"text": "DOM",
+			"character": "DOM",
+			"characterKey": "DOM",
+			"extension": null,
+			"dual": false,
+			"lines": [
+				{
+					"text": "The road must go somewhere.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 218,
+			"length": 33,
+			"text": "The car rolls towards the valley."
+		}
+	]
+}

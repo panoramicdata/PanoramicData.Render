@@ -1,0 +1,213 @@
+{
+	"titlePage": [
+		{
+			"key": "Title",
+			"value": "The Lamp"
+		},
+		{
+			"key": "Credit",
+			"value": "A play by"
+		},
+		{
+			"key": "Author",
+			"value": "Jules Poster"
+		},
+		{
+			"key": "Draft date",
+			"value": "1 May"
+		}
+	],
+	"blocks": [
+		{
+			"kind": "Direction",
+			"form": "Centered",
+			"start": 74,
+			"length": 12,
+			"text": "CHARACTERS"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 88,
+			"length": 39,
+			"text": "ANA - The caretaker.\nSAM - A neighbour."
+		},
+		{
+			"kind": "Direction",
+			"form": "Centered",
+			"start": 129,
+			"length": 9,
+			"text": "SETTING"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 140,
+			"length": 17,
+			"text": "A closed library."
+		},
+		{
+			"kind": "Act",
+			"form": "Centered",
+			"start": 159,
+			"length": 9,
+			"text": "ACT ONE"
+		},
+		{
+			"kind": "Scene",
+			"form": "Heading",
+			"start": 170,
+			"length": 8,
+			"text": "SCENE 1"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 180,
+			"length": 21,
+			"text": "Lamplight. ANA reads."
+		},
+		{
+			"kind": "Entrance",
+			"form": "Action",
+			"start": 203,
+			"length": 10,
+			"text": "Enter SAM.",
+			"characterKeys": [
+				"SAM"
+			]
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 215,
+			"length": 34,
+			"text": "SAM",
+			"character": "SAM",
+			"characterKey": "SAM",
+			"extension": null,
+			"dual": false,
+			"lines": [
+				{
+					"text": "(breathless)",
+					"parenthetical": true
+				},
+				{
+					"text": "Is it still here?",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 251,
+			"length": 18,
+			"text": "ANA",
+			"character": "ANA",
+			"characterKey": "ANA",
+			"extension": null,
+			"dual": false,
+			"lines": [
+				{
+					"text": "It never left.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Song",
+			"form": "Lyric",
+			"start": 271,
+			"length": 29,
+			"text": "Over the hills\nand far away"
+		},
+		{
+			"kind": "Exit",
+			"form": "Action",
+			"start": 302,
+			"length": 14,
+			"text": "They all exit."
+		},
+		{
+			"kind": "EndOf",
+			"form": "Centered",
+			"start": 318,
+			"length": 14,
+			"text": "END OF SCENE"
+		},
+		{
+			"kind": "Scene",
+			"form": "Heading",
+			"start": 334,
+			"length": 8,
+			"text": "SCENE 2"
+		},
+		{
+			"kind": "Entrance",
+			"form": "Action",
+			"start": 344,
+			"length": 11,
+			"text": "ANA enters.",
+			"characterKeys": [
+				"ANA"
+			]
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 357,
+			"length": 11,
+			"text": "ANA",
+			"character": "ANA",
+			"characterKey": "ANA",
+			"extension": null,
+			"dual": false,
+			"lines": [
+				{
+					"text": "Nobody.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Interval",
+			"form": "Centered",
+			"start": 370,
+			"length": 10,
+			"text": "INTERVAL"
+		},
+		{
+			"kind": "Act",
+			"form": "Centered",
+			"start": 382,
+			"length": 9,
+			"text": "ACT TWO"
+		},
+		{
+			"kind": "Scene",
+			"form": "Heading",
+			"start": 393,
+			"length": 8,
+			"text": "SCENE 1"
+		},
+		{
+			"kind": "Exit",
+			"form": "Action",
+			"start": 403,
+			"length": 19,
+			"text": "Exeunt ANA and SAM.",
+			"characterKeys": [
+				"ANA",
+				"SAM"
+			]
+		},
+		{
+			"kind": "EndOf",
+			"form": "Centered",
+			"start": 424,
+			"length": 9,
+			"text": "CURTAIN"
+		}
+	]
+}

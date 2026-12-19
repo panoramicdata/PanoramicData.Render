@@ -35,7 +35,9 @@ jobs:
       run: dotnet build --no-restore --configuration Release
 
     - name: Pack
-      run: dotnet pack PanoramicData.Render/PanoramicData.Render.csproj --no-build --configuration Release --output ./artifacts
+      run: |
+        dotnet pack PanoramicData.Screenplay/PanoramicData.Screenplay.csproj --no-build --configuration Release --output ./artifacts
+        dotnet pack PanoramicData.Render/PanoramicData.Render.csproj --no-build --configuration Release --output ./artifacts
 
     - name: Upload NuGet artifact
       uses: actions/upload-artifact@v7
@@ -75,7 +77,9 @@ jobs:
         dotnet-version: '11.0.x'
 
     - name: Build tests
-      run: dotnet build PanoramicData.Render.Test/PanoramicData.Render.Test.csproj --configuration Debug
+      run: |
+        dotnet build PanoramicData.Render.Test/PanoramicData.Render.Test.csproj --configuration Debug
+        dotnet build PanoramicData.Screenplay.Test/PanoramicData.Screenplay.Test.csproj --configuration Debug
 
     # The test project is a Microsoft.Testing.Platform application
     # (UseMicrosoftTestingPlatformRunner), so coverage is collected by running the
@@ -94,6 +98,14 @@ jobs:
         --coverage-output-format cobertura
         --coverage-output coverage.cobertura.xml
 
+    - name: Run PanoramicData.Screenplay tests with coverage
+      run: >-
+        ./PanoramicData.Screenplay.Test/bin/Debug/net11.0/PanoramicData.Screenplay.Test
+        --coverage
+        --coverage-settings ${{ github.workspace }}/coverage.config
+        --coverage-output-format cobertura
+        --coverage-output coverage.cobertura.xml
+
     # continue-on-error: a Codacy outage must not turn a passing test run red. The
     # trade-off is that an expired or missing project token fails silently, so
     # check the step log for "Coverage received successfully".
@@ -102,7 +114,7 @@ jobs:
       uses: codacy/codacy-coverage-reporter-action@v1
       with:
         project-token: ${{ secrets.CODACY_PROJECT_TOKEN }}
-        coverage-reports: PanoramicData.Render.Test/bin/Debug/net11.0/TestResults/coverage.cobertura.xml
+        coverage-reports: PanoramicData.Render.Test/bin/Debug/net11.0/TestResults/coverage.cobertura.xml,PanoramicData.Screenplay.Test/bin/Debug/net11.0/TestResults/coverage.cobertura.xml
 
     - name: Upload coverage artifact
       if: always()
@@ -110,7 +122,9 @@ jobs:
       uses: actions/upload-artifact@v7
       with:
         name: coverage
-        path: PanoramicData.Render.Test/bin/Debug/net11.0/TestResults/coverage.cobertura.xml
+        path: |
+          PanoramicData.Render.Test/bin/Debug/net11.0/TestResults/coverage.cobertura.xml
+          PanoramicData.Screenplay.Test/bin/Debug/net11.0/TestResults/coverage.cobertura.xml
         retention-days: 7
 
   publish:

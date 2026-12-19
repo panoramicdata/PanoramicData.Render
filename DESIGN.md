@@ -428,7 +428,10 @@ act label is recognized as structure by stage and television profiles. See
 [the Fountain rendering contract](docs/fountain-rendering.md) for the exact
 mapping and layout references.
 
-The parser produces semantic blocks. Rule-specific pagination consumes those
-blocks using measured monospaced lines. The painter uses the existing
+The renderer reads Fountain through the PanoramicData.Screenplay package, built
+from this repository (see its [README](PanoramicData.Screenplay/README.md)), and
+keeps the elements it prints: outline sections, synopses and notes are left out.
+The parsed form of each example is pinned by `FountainParserSnapshotTests`.
+Rule-specific pagination consumes those blocks using measured monospaced lines. The painter uses the existing
 `PdfRenderTarget`. This is a separate path from the DOCX ingestion and layout
 pipeline. Automatic breaks, numbering, and continuation cues are PDF-only.

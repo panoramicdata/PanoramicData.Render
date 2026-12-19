@@ -1,0 +1,138 @@
+{
+	"titlePage": [
+		{
+			"key": "Title",
+			"value": "Outline"
+		},
+		{
+			"key": "Author",
+			"value": "Someone"
+		}
+	],
+	"blocks": [
+		{
+			"kind": "Act",
+			"form": "Section",
+			"start": 32,
+			"length": 10,
+			"text": "Prologue",
+			"sectionDepth": 1
+		},
+		{
+			"kind": "Scene",
+			"form": "Section",
+			"start": 44,
+			"length": 11,
+			"text": "The road",
+			"sectionDepth": 2
+		},
+		{
+			"kind": "Note",
+			"form": "Synopsis",
+			"start": 57,
+			"length": 24,
+			"text": "They meet on the road."
+		},
+		{
+			"kind": "Scene",
+			"form": "Heading",
+			"start": 83,
+			"length": 15,
+			"text": "EXT. ROAD - DAY"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 100,
+			"length": 39,
+			"text": "A cart passes.  Dust."
+		},
+		{
+			"kind": "Note",
+			"form": "Note",
+			"start": 141,
+			"length": 23,
+			"text": "Rewrite this scene."
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 166,
+			"length": 15,
+			"text": "WALKER",
+			"character": "WALKER",
+			"characterKey": "WALKER",
+			"extension": null,
+			"dual": false,
+			"lines": [
+				{
+					"text": "Morning.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 183,
+			"length": 31,
+			"text": "DRIVER (O.S.)",
+			"character": "DRIVER",
+			"characterKey": "DRIVER",
+			"extension": "(O.S.)",
+			"dual": false,
+			"lines": [
+				{
+					"text": "Morning yourself.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "PageBreak",
+			"form": "PageBreak",
+			"start": 216,
+			"length": 3,
+			"text": ""
+		},
+		{
+			"kind": "Act",
+			"form": "Section",
+			"start": 221,
+			"length": 9,
+			"text": "Act One",
+			"sectionDepth": 1
+		},
+		{
+			"kind": "Scene",
+			"form": "Heading",
+			"start": 232,
+			"length": 8,
+			"text": "THE INN"
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 242,
+			"length": 11,
+			"text": "BOTH",
+			"character": "BOTH",
+			"characterKey": "BOTH",
+			"extension": null,
+			"dual": true,
+			"lines": [
+				{
+					"text": "Ale!",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Direction",
+			"form": "Transition",
+			"start": 299,
+			"length": 9,
+			"text": "FADE OUT."
+		}
+	]
+}

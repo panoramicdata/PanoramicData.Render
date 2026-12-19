@@ -1,57 +1,34 @@
-using System.Text.RegularExpressions;
+using PanoramicData.Screenplay;
 
 namespace PanoramicData.Render;
 
-internal static partial class FountainScriptParser
+/// <summary>
+/// Reads Fountain through PanoramicData.Screenplay and keeps the elements the page builder lays out. Sections, synopses
+/// and notes are outline only and are not printed.
+/// </summary>
+internal static class FountainScriptParser
 {
 	public static FountainScript Parse(string source, CancellationToken cancellationToken)
 	{
-		var text = source.TrimStart('\uFEFF').ReplaceLineEndings("\n");
-		text = Boneyard().Replace(text, string.Empty);
-		text = Notes().Replace(text, string.Empty);
-		var lines = text.Split('\n');
-		var title = ReadTitle(lines, out var index);
-		var blocks = new List<FountainBlock>();
-
-		while (index < lines.Length)
+		var document = ScreenplayDocument.Parse(source, cancellationToken);
+		var title = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+		foreach (var field in document.TitlePage)
 		{
-			cancellationToken.ThrowIfCancellationRequested();
-			if (IsOmitted(lines[index].Trim()))
-			{
-				index++;
-				continue;
-			}
-
-			if (TryReadDialogue(lines, ref index, out var dialogue))
-			{
-				blocks.Add(dialogue);
-				continue;
-			}
-
-			blocks.Add(ReadBodyBlock(lines, ref index));
+			title[field.Key] = field.Value;
 		}
 
-		return new FountainScript(title, blocks);
+		return new FountainScript(title, [.. document.Blocks.SelectMany(ToBlocks)]);
 	}
 
-	private static bool IsOmitted(string value)
+	private static IEnumerable<FountainBlock> ToBlocks(ScreenplayBlock block) => block.Form switch
 	{
-		return value.Length == 0 || value.StartsWith('#') || value.StartsWith('=') && !PageBreak().IsMatch(value);
-	}
-
-	private static bool IsBoundary(string line) => (line != "  " && string.IsNullOrWhiteSpace(line))
-		|| line.TrimStart() is ['#' or '=' or '~' or '>', ..];
-
-	private static bool IsTransition(string line) =>
-		!line.Any(char.IsLower) && (line.EndsWith("TO:", StringComparison.Ordinal)
-			|| line is "FADE IN:" or "FADE OUT:" or "FADE OUT." or "CUT TO BLACK.");
-
-	[GeneratedRegex(@"(?:/\*).*?(?:\*/|\z)", RegexOptions.Singleline | RegexOptions.CultureInvariant | RegexOptions.NonBacktracking)]
-	private static partial Regex Boneyard();
-
-	[GeneratedRegex(@"\[\[.*?\]\]", RegexOptions.Singleline | RegexOptions.CultureInvariant | RegexOptions.NonBacktracking)]
-	private static partial Regex Notes();
-
-	[GeneratedRegex(@"^={3,}$", RegexOptions.CultureInvariant)]
-	private static partial Regex PageBreak();
+		FountainForm.Action => [new(FountainBlockKind.Action, block.Text)],
+		FountainForm.Heading => [new(FountainBlockKind.Scene, block.Text)],
+		FountainForm.Dialogue => [new(FountainBlockKind.Dialogue, block.Cue!, [.. block.Lines.Select(static line => new FountainSpeechLine(line.Text, line.IsParenthetical))], block.IsDualDialogue)],
+		FountainForm.Centered => [new(FountainBlockKind.Centered, block.Text)],
+		FountainForm.Transition => [new(FountainBlockKind.Transition, block.Text)],
+		FountainForm.PageBreak => [new(FountainBlockKind.PageBreak, string.Empty)],
+		FountainForm.Lyric => block.Text.Split('\n').Select(static line => new FountainBlock(FountainBlockKind.Lyric, line)),
+		_ => []
+	};
 }

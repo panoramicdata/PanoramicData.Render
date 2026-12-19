@@ -1,0 +1,50 @@
+{
+	"titlePage": {},
+	"blocks": [
+		{
+			"kind": "Transition",
+			"text": "CUT TO:"
+		},
+		{
+			"kind": "Scene",
+			"text": "EXT. HILL - DAY"
+		},
+		{
+			"kind": "Dialogue",
+			"text": "SAM",
+			"speech": [
+				{
+					"text": "(beat)",
+					"parenthetical": true
+				},
+				{
+					"text": "Hello.",
+					"parenthetical": false
+				},
+				{
+					"text": "Again.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Transition",
+			"text": "SMASH TO:"
+		},
+		{
+			"kind": "Dialogue",
+			"text": "ANA",
+			"speech": [
+				{
+					"text": "Not today.",
+					"parenthetical": false
+				}
+			],
+			"dual": true
+		},
+		{
+			"kind": "Action",
+			"text": "Action line"
+		}
+	]
+}

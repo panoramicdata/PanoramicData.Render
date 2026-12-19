@@ -4,6 +4,8 @@
   <Project Path="PanoramicData.Render.ReferenceGenerator/PanoramicData.Render.ReferenceGenerator.csproj" />
   <Project Path="PanoramicData.Render.Demo/PanoramicData.Render.Demo.csproj" />
   <Project Path="PanoramicData.Render.Test/PanoramicData.Render.Test.csproj" />
+  <Project Path="PanoramicData.Screenplay/PanoramicData.Screenplay.csproj" />
+  <Project Path="PanoramicData.Screenplay.Test/PanoramicData.Screenplay.Test.csproj" />
   <Folder Name="/Solution Items/">
     <File Path=".codacy.yml" />
     <File Path=".editorconfig" />

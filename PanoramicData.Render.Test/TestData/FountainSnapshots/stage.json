@@ -1,0 +1,95 @@
+{
+	"titlePage": {
+		"Author": "Jules Poster",
+		"Credit": "A play by",
+		"Title": "A Small Light"
+	},
+	"blocks": [
+		{
+			"kind": "Centered",
+			"text": "CHARACTERS"
+		},
+		{
+			"kind": "Action",
+			"text": "ANA - The library caretaker."
+		},
+		{
+			"kind": "Action",
+			"text": "SAM - A neighbour with a spare key."
+		},
+		{
+			"kind": "Centered",
+			"text": "SETTING"
+		},
+		{
+			"kind": "Action",
+			"text": "A closed library."
+		},
+		{
+			"kind": "Centered",
+			"text": "TIME"
+		},
+		{
+			"kind": "Action",
+			"text": "After sunset."
+		},
+		{
+			"kind": "Centered",
+			"text": "ACT I"
+		},
+		{
+			"kind": "Scene",
+			"text": "SCENE 1"
+		},
+		{
+			"kind": "Action",
+			"text": "A light glows in the window."
+		},
+		{
+			"kind": "Dialogue",
+			"text": "ANA",
+			"speech": [
+				{
+					"text": "(quietly)",
+					"parenthetical": true
+				},
+				{
+					"text": "I found the key.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Dialogue",
+			"text": "SAM",
+			"speech": [
+				{
+					"text": "Then who locked the door?",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Scene",
+			"text": "SCENE 2"
+		},
+		{
+			"kind": "Action",
+			"text": "A door closes."
+		},
+		{
+			"kind": "Dialogue",
+			"text": "ANA",
+			"speech": [
+				{
+					"text": "We can leave now.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Centered",
+			"text": "END OF ACT I"
+		}
+	]
+}

@@ -1,0 +1,126 @@
+{
+	"titlePage": [
+		{
+			"key": "Title",
+			"value": "The Station"
+		},
+		{
+			"key": "Credit",
+			"value": "Written by"
+		},
+		{
+			"key": "Author",
+			"value": "Jules Poster"
+		}
+	],
+	"blocks": [
+		{
+			"kind": "Act",
+			"form": "Centered",
+			"start": 60,
+			"length": 9,
+			"text": "ACT ONE"
+		},
+		{
+			"kind": "Direction",
+			"form": "Transition",
+			"start": 71,
+			"length": 8,
+			"text": "FADE IN:"
+		},
+		{
+			"kind": "Scene",
+			"form": "Heading",
+			"start": 81,
+			"length": 20,
+			"text": "INT. STATION - NIGHT"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 103,
+			"length": 16,
+			"text": "The clock stops."
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 121,
+			"length": 46,
+			"text": "ANA (V.O.)",
+			"character": "ANA",
+			"characterKey": "ANA",
+			"extension": "(V.O.)",
+			"dual": false,
+			"lines": [
+				{
+					"text": "(quietly)",
+					"parenthetical": true
+				},
+				{
+					"text": "I missed the last train.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "Direction",
+			"form": "Transition",
+			"start": 169,
+			"length": 9,
+			"text": "FADE OUT."
+		},
+		{
+			"kind": "EndOf",
+			"form": "Centered",
+			"start": 180,
+			"length": 16,
+			"text": "END OF ACT ONE"
+		},
+		{
+			"kind": "Act",
+			"form": "Centered",
+			"start": 198,
+			"length": 9,
+			"text": "ACT TWO"
+		},
+		{
+			"kind": "Scene",
+			"form": "Heading",
+			"start": 209,
+			"length": 21,
+			"text": "EXT. PLATFORM - NIGHT"
+		},
+		{
+			"kind": "Direction",
+			"form": "Action",
+			"start": 232,
+			"length": 17,
+			"text": "A light flickers."
+		},
+		{
+			"kind": "Speech",
+			"form": "Dialogue",
+			"start": 251,
+			"length": 25,
+			"text": "SAM",
+			"character": "SAM",
+			"characterKey": "SAM",
+			"extension": null,
+			"dual": false,
+			"lines": [
+				{
+					"text": "I can wait with you.",
+					"parenthetical": false
+				}
+			]
+		},
+		{
+			"kind": "EndOf",
+			"form": "Centered",
+			"start": 278,
+			"length": 16,
+			"text": "END OF ACT TWO"
+		}
+	]
+}
