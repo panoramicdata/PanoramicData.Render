@@ -3,7 +3,7 @@ namespace PanoramicData.Screenplay;
 /// <summary>What the flow grammar reads from the text at the caret: the speakers and where the caret is in the structure.</summary>
 internal sealed class FlowReading
 {
-	private FlowReading(SpeakerContext speakers, StructurePosition position)
+	internal FlowReading(SpeakerContext speakers, StructurePosition position)
 	{
 		Speakers = speakers;
 		Position = position;
