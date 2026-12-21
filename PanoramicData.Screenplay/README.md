@@ -16,6 +16,7 @@ It has no UI, no storage and no dependencies, and supports .NET 11.0.
   outline-style scripts. The writer emits the PanoramicData.Render dialect.
 - **Text changes.** A change is a range and its new text. Changes apply and invert, and a document re-reads only the
   blocks a change touched.
+- **Writing with flow.** A keystroke grammar, speaker ranking and direction abbreviations, with conformance fixtures.
 - **Compare.** Two versions are compared block by block: added, removed, moved and changed. Speakers are compared by
   key.
 
@@ -63,6 +64,43 @@ var fountain = FountainWriter.Write(edited);
 
 Notes within other text and the boneyard (`/* */`) are left out of the text. Byte-order marks are skipped, and any line
 ending is accepted (`\r\n`, `\n`, `\r` and the other Unicode line endings), mixed within one source.
+
+## Writing with flow
+
+`FlowGrammar` is the keystroke grammar of a script editor: a pure state machine over keys, the Fountain text, the caret,
+the cast and the abbreviation list, whose output is text changes. An editor keeps a `FlowState`, passes each key to
+`FlowGrammar.Press` and applies the changes it returns; `FlowGrammar.Suggest` gives the listbox options, the ghost text,
+a prompt and a screen-reader announcement.
+
+```csharp
+var context = new FlowContext { Cast = [new FlowCastMember("CINDERELLA"), new FlowCastMember("BUTTONS")] };
+var state = FlowGrammar.Begin(source, caret);
+var result = FlowGrammar.Press(state, FlowKey.Enter, context);
+editor.Apply(result.Changes);
+state = result.State;
+```
+
+- **Return** continues the element: a new verse line, or a new lyric line. **Return twice** opens a new block.
+- At a new block, **a letter then Space** picks the speaker and writes the cue. **The same letter again** cycles to
+  the next by frequency, before Space; **two different letters** narrow by prefix. A name that matches no one is added
+  as a new character with Return. **Space alone** picks the other speaker of a two-hander.
+- **A letter or two then Tab** completes a stage direction from the `AbbreviationList`; the longest match wins.
+  Directions that take characters ask who: letters pick, `,` or `&` adds another, `*` means everyone, and Return writes
+  it in the script's `DirectionConvention`, Modern (`CINDERELLA exits.`) or Classic (`Exit CINDERELLA.`). **Tab alone**
+  starts a free direction.
+- **A third Return** opens the structure menu (`StructureMenu`): End of scene, Interval, End of act, Song, Curtain and
+  The end, leaving out what does not fit. Further Returns move down it; Space or an item's letter writes it.
+- **Undo** takes back the last automatic choice first, and **Backspace** in an empty speech goes back to the pick.
+- Pasted text is never put through the grammar.
+
+`SpeakerRanking` orders the candidates: the most recent speaker in the scene if on stage; the others on stage; the
+scene's cast off stage; everyone else; each by the lines they speak, then by name. The previous speaker goes last. Who is
+on stage is read from the entrances and exits.
+
+The conformance fixtures are in the package, in `fixtures/flow`: JSON files of cases, each with the text (`|` marks the
+caret), the keys (`{Enter}`, `{Tab}`, `{Backspace}`, `{Escape}`, `{Undo}`, `{Paste:text}`, `{Choose:n}` and typed
+characters) and the expected text, mode and suggestion. Another implementation of the grammar, such as the JavaScript one
+in PanoramicData.Blazor, runs the same cases.
 
 ## Input limits
 

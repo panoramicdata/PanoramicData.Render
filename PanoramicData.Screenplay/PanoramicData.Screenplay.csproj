@@ -29,5 +29,7 @@
   <ItemGroup>
     <None Include="Logo.png" Pack="true" PackagePath="" />
     <None Include="README.md" Pack="true" PackagePath="" />
+    <!-- The flow grammar's conformance fixtures, so that other implementations can run the same cases. -->
+    <None Include="Flow\Fixtures\*.json" Pack="true" PackagePath="fixtures/flow" />
   </ItemGroup>
 </Project>
